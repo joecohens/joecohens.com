@@ -2,7 +2,7 @@
 import { useTheme } from "next-themes";
 
 export default function Home() {
-  const { theme, setTheme, systemTheme } = useTheme();
+  const { theme, resolvedTheme, setTheme, systemTheme } = useTheme();
 
   if (theme === systemTheme) {
     setTheme("system");
@@ -116,7 +116,7 @@ export default function Home() {
           <button
             className="rounded-full px-4 py-2 text-3xl leading-none dark:text-white"
             onClick={() => {
-              setTheme(theme === "light" ? "dark" : "light");
+              setTheme(resolvedTheme === "light" ? "dark" : "light");
             }}
           >
             ☼
