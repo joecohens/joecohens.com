@@ -7,7 +7,6 @@ export const metadata = {
   openGraph: {
     title: "Joe Cohen",
     description: "Co-Founder & CTO at Draftea | Multipreneur | Investor",
-    title: "Next.js",
     url: "https://joecohens.com",
     siteName: "Joe Cohen",
     images: [
